@@ -1,0 +1,70 @@
+console.log(currentBlock);
+const currentBlock = await ethers.provider.getBlockNumber();
+console.log(currentBlock);
+console.log(currentBlock);const currentBlock = await ethers.provider.getBlockNumber();
+const currentBlock = await ethers.provider.getBlockNumber();
+console.log(currentBlock);
+const currentBlock = await ethers.provider.getBlockNumber();
+console.log("Bloque de esa transaccion:", receiptCheck.blockNumber);
+const receiptCheck = await ethers.provider.getTransactionReceipt("0x6c121dc1300533085270300cf914f0cc022e0e7dc545178d28a53e1301735587");
+const receipt2 = await tx2.wait();
+console.log("Remesa enviada, tx hash:", receipt2.hash);
+const receipt2 = await tx2.wait();
+const tx2 = await router.sendRemittance(receiver, montoCorrecto);
+console.log("Remesa enviada, tx hash:", receipt2.hash);
+const receipt2 = await tx2.wait();
+const tx2 = await router.sendRemittance(receiver, montoCorrecto);
+console.log("Remesa enviada, tx hash:", receipt2.hash);
+const receipt2 = await tx2.wait();
+const tx2 = await router.sendRemittance(receiver, montoCorrecto);
+console.log("Remesa enviada, tx hash:", receipt.hash);
+const receipt = await txSend.wait();
+const txSend = await router.sendRemittance(receiver, montoCorrecto);
+const montoCorrecto = ethers.parseUnits("1", 6);
+clear
+cls
+console.log("Decimales reales de FXRP:", dec);
+const dec = await fxrpFull.decimals();
+);  "0x0b6A3645c240605887a5532109323A3E12273dc7"  ["function decimals() view returns (uint8)"],const fxrpFull = await ethers.getContractAt(
+console.log("Decimales reales de FXRP:", dec);
+const dec = await fxrpFull.decimals();
+);  "0x0b6A3645c240605887a5532109323A3E12273dc7"  ["function decimals() view returns (uint8)"],const fxrpFull = await ethers.getContractAt(
+console.log("Balance crudo (sin formatear):", rawBalance.toString());
+const rawBalance = await fxrp.balanceOf(signer.address);
+console.log("Decimales de FXRP:", decimals);
+const decimals = await fxrp.decimals();
+console.log("Allowance:", ethers.formatEther(allowance));
+console.log("Balance FXRP:", ethers.formatEther(balance));
+const allowance = await fxrp.allowance(signer.address, await router.getAddress());
+const balance = await fxrp.balanceOf(signer.address);
+const [signer] = await ethers.getSigners();
+const fxrp = await ethers.getContractAt("IERC20", "0x0b6A3645c240605887a5532109323A3E12273dc7");
+console.log("Allowance:", ethers.formatEther(allowance));
+console.log("Balance FXRP:", ethers.formatEther(balance));
+const allowance = await fxrp.allowance(signer.address, await router.getAddress());
+const balance = await fxrp.balanceOf(signer.address);
+const [signer] = await ethers.getSigners();
+console.log("Allowance:", ethers.formatEther(allowance));const fxrp = await ethers.getContractAt("IERC20", "0x0b6A3645c240605887a5532109323A3E12273dc7");
+console.log("Balance FXRP:", ethers.formatEther(balance));
+const allowance = await fxrp.allowance(signer.address, await router.getAddress());
+const balance = await fxrp.balanceOf(signer.address);
+console.log("Allowance:", ethers.formatEther(allowance));const [signer] = await ethers.getSigners();
+console.log("Balance FXRP:", ethers.formatEther(balance));
+const allowance = await fxrp.allowance(signer.address, await router.getAddress());
+const balance = await fxrp.balanceOf(signer.address);
+const [signer] = await ethers.getSigners();
+const fxrp = await ethers.getContractAt("IERC20", "0x0b6A3645c240605887a5532109323A3E12273dc7");
+console.log("Allowance:", ethers.formatEther(allowance));
+console.log("Balance FXRP:", ethers.formatEther(balance));
+const allowance = await fxrp.allowance(signer.address, await router.getAddress());
+const balance = await fxrp.balanceOf(signer.address);
+const [signer] = await ethers.getSigners();
+const fxrp = await ethers.getContractAt("IERC20", "0x0b6A3645c240605887a5532109323A3E12273dc7");
+await router.sendRemittance.staticCall(receiver, monto);
+console.log("Remesa enviada, tx hash:", receipt.hash);
+const receipt = await txSend.wait();
+const txSend = await router.sendRemittance(receiver, monto);
+const monto = ethers.parseEther("1");
+const receiver = "0xcae65B5D754955b1cA34E09624C33cCa659784FA";
+const router = await ethers.getContractAt("RemittanceRouter", "0x0c29f9C6c5A046DDF0056682214c03aC9f9A3547");
+npx hardhat console --network coston2
